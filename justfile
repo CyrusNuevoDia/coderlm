@@ -44,7 +44,7 @@ publish target:
     set -euo pipefail
     case "{{ target }}" in
         npm)  npm publish ;;
-        pypi) uv build && uv publish ;;
+        pypi) gh workflow run publish-pypi.yml --ref main ;;
     esac
 
 # Bump version in package.json and pyproject.toml (default: patch)
