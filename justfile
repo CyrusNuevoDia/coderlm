@@ -43,7 +43,7 @@ publish target:
     #!/usr/bin/env bash
     set -euo pipefail
     case "{{ target }}" in
-        npm)  npm publish ;;
+        npm)  gh workflow run publish-npm.yml --ref main ;;
         pypi) gh workflow run publish-pypi.yml --ref main ;;
     esac
 

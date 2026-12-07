@@ -23,7 +23,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/zenbase-ai/coderlm.git"
+    "url": "git+https://github.com/CyrusNuevoDia/coderlm.git"
   },
   "devDependencies": {
     "@biomejs/biome": "2.4.0",
